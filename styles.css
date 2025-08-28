@@ -1,0 +1,25 @@
+body {
+   color: gold;
+   background: green; 
+   margin: 0px;
+}
+
+
+header{
+border-bottom: solid 2px yellow; 
+padding: 20px;
+font-size: 32px;
+color: yellow;
+}
+
+section{
+    background: brown;
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
